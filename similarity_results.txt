@@ -1,0 +1,5 @@
+links : 0.9655
+sessions : 0.9583
+weekly : 0.9582
+provide : 0.9506
+for : 0.9388
